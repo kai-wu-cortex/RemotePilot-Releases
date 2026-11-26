@@ -1,7 +1,7 @@
 # RemotePilot — 用 Apple TV 遥控器或 iPhone 控制 Mac
 
 [![Stable Release](https://img.shields.io/github/v/release/kai-wu-cortex/RemotePilot-Releases?label=Stable%20稳定版)](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/latest)
-[![Nightly Preview](https://img.shields.io/badge/Nightly-1.1.5--nightly.6-blue)](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/tag/v1.1.5-nightly.6)
+[![Nightly Preview](https://img.shields.io/badge/Nightly-1.1.6--nightly.3-blue)](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/tag/v1.1.6-nightly.3)
 ![Platform](https://img.shields.io/badge/platform-macOS-000000?logo=apple)
 ![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-M1%20及后续芯片-111111)
 ![License](https://img.shields.io/badge/license-Proprietary-red)
@@ -16,8 +16,8 @@ RemotePilot turns an Apple TV Siri Remote or iPhone into a trackpad, customizabl
 
 | 通道 | 当前版本 | 下载与说明 |
 | --- | --- | --- |
-| Stable 稳定版 | **1.1.5** | [官网静态下载](https://remotepilot.site/download/RemotePilot-Apple-Silicon-v1.1.5.dmg) · [GitHub DMG](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/latest/download/RemotePilot.dmg) · [更新说明](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/tag/v1.1.5) |
-| Nightly 预览版 | **1.1.5-nightly.6** | [下载预览版 RemotePilot.dmg](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/download/v1.1.5-nightly.6/RemotePilot.dmg) · [查看更新内容](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/tag/v1.1.5-nightly.6) |
+| Stable 稳定版 | **1.1.7** | [官网静态下载](https://remotepilot.site/download/RemotePilot-Apple-Silicon-v1.1.7.dmg) · [GitHub DMG](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/latest/download/RemotePilot.dmg) · [更新说明](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/tag/v1.1.7) |
+| Nightly 预览版 | **1.1.6-nightly.3** | [下载预览版 RemotePilot.dmg](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/download/v1.1.6-nightly.3/RemotePilot.dmg) · [查看更新内容](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/tag/v1.1.6-nightly.3) |
 
 支持 Apple Silicon Mac（M1 及后续芯片）和 macOS 12 或更高版本。Nightly 用于抢先体验与反馈，可能不如 Stable 稳定；它**不会替换**稳定版的 `releases/latest` 下载入口。
 
@@ -39,18 +39,20 @@ iPhone 客户端与 Mac 端 RemotePilot 配对后，可作为另一种输入设�
 - **iPhone 麦克风语音输入**：按住说话，将音频传给 Mac 识别，并在手机上查看实时状态、音量波形和转写文字。
 - **Launcher 与自定义 Deck**：查看从 Mac 同步的应用图标和运行状态，快速打开应用；将应用、常用操作和自定义快捷键编排成个人控制面板。
 - **游戏键盘**：横屏使用可编辑的按键、摇杆和滑杆布局，将游戏或创作软件所需的键盘操作发送给 Mac。
-- **Mac 控制栏**：从手机触发亮度、音量、媒体播放、Escape、调度中心等系统动作；它是操作面板，不是对 macOS 原生 Touch Bar 内容的镜像。
+- **Mac 控制栏**：从手机触发亮度、音量、媒体播放、Escape、调度中心等系统动作；另可通过兼容版本的客户端使用 Wi-Fi Touch Bar 镜像；实际可用性取决于 Mac 环境与客户端版本。
 - **配对与连接**：首次连接需在两端确认配对码；触控与按键通过低延迟蓝牙通道传输，语音可通过加密 Wi-Fi 传输并在网络异常时回退蓝牙。
 
-## 最新 Stable：1.1.5
+## 最新 Stable：1.1.7
 
-2026 年 10 月 13 日的正式版汇集了 1.1.3 以来的虚拟九键、语音转写胶囊、外圈三模式、macOS 27 兼容及 iPhone 伴侣 Mac 端支持。更新内容在首次启动时按使用场景展示，也可从应用菜单重新打开。[阅读完整 1.1.5 更新说明](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/tag/v1.1.5)。
+2026 年 11 月 26 日发布。正式版汇集了 1.1.5 以来的 Helper 连接恢复与兼容修复、第三方语音输入法快捷键引导及自动映射、A1962 实验性陀螺仪空鼠、外圈一键切换提示、一键唤醒解锁、睡眠保护及连接提示开关，并改进设备识别、按键触发与更新检查。首次启动以动态演示介绍完整升级，也可从应用菜单重新打开。[阅读完整 1.1.7 更新说明](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/tag/v1.1.7)。
 
-本次 DMG 只更新 Mac 端，iPhone 客户端需要单独安装。1.1.5 沿用 1.1.3 的 Apple Development 签名方式，尚未公证；首次打开时 macOS 可能要求在“系统设置 → 隐私与安全性”中手动允许运行。
+iPhone Touch Bar 镜像与语音连接改进需要配套客户端支持；本次只发布 Mac 安装包，iPhone 客户端需单独更新。Touch Bar 实测帧率约 41–48 FPS，不承诺固定 60 FPS；小米 RC001 开发分支未纳入本次正式版。
+
+1.1.7 沿用此前的 Apple Development 签名方式，尚未公证；首次打开时 macOS 可能要求在“系统设置 → 隐私与安全性”中手动允许运行。一键解锁适用于正常锁屏，不适用于 FileVault 开机解锁。
 
 ## 快速开始
 
-1. 按需要下载 [Stable 稳定版](https://remotepilot.site/download/RemotePilot-Apple-Silicon-v1.1.5.dmg) 或 [Nightly 预览版](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/download/v1.1.5-nightly.6/RemotePilot.dmg)。
+1. 按需要下载 [Stable 稳定版](https://remotepilot.site/download/RemotePilot-Apple-Silicon-v1.1.7.dmg) 或 [Nightly 预览版](https://github.com/kai-wu-cortex/RemotePilot-Releases/releases/download/v1.1.6-nightly.3/RemotePilot.dmg)。
 2. 打开 DMG，将 RemotePilot 拖入“应用程序”文件夹。
 3. 在 macOS 蓝牙设置中配对 Siri Remote；不同型号的配对按键不同，请跟随应用内设备指南。
 4. 按应用指引授予辅助功能、输入监控、蓝牙及所需的麦克风权限，然后配置触控与按键映射。
